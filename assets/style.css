@@ -438,7 +438,7 @@ li {
   margin-bottom: var(--space-5);
 }
 
-/* ---------- メンバー ---------- */
+/* ---------- 教員紹介 ---------- */
 .member-name {
   font-family: var(--font-serif);
   font-size: 1.25rem;
@@ -452,21 +452,6 @@ li {
 .member-links {
   margin: var(--space-1) 0 0;
   font-size: 0.95rem;
-}
-.member-list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-.member-list li {
-  padding: var(--space-2) 0;
-  border-bottom: 1px solid var(--color-line);
-}
-.member-list li:last-child {
-  border-bottom: none;
-}
-.placeholder {
-  color: var(--color-muted);
 }
 
 /* ---------- 研究アプローチ: 探究のサイクル ---------- */
