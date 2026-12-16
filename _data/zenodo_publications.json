@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14",
- "count": 211,
+ "generated": "2026-12-17",
+ "count": 212,
  "author": {
   "name": "河合 勝彦",
   "name_en": "Katsuhiko Kawai",
@@ -75,6 +75,25 @@
   }
  ],
  "works": [
+  {
+   "id": 25219165,
+   "concept_id": "25219164",
+   "category": "stats",
+   "title": "scikit-learnチュートリアル全集",
+   "type": "technicalnote",
+   "date": "2026-12-15",
+   "first_date": "2026-12-15",
+   "versions": 1,
+   "doi": "10.5281/zenodo.25219165",
+   "doi_url": "https://doi.org/10.5281/zenodo.25219165",
+   "concept_doi": "10.5281/zenodo.25219164",
+   "url": "https://zenodo.org/records/25219165",
+   "license": "cc-by-4.0",
+   "keywords": [],
+   "related": [],
+   "abstract": "本書の構成(00 準備編 ― 08 練習問題集)\n00–02 基礎編 Python・NumPy・pandas 入門,uv/PEP 723 環境構築,前処理,\n評価指標,過学習,交差検証\n03–04 実践編 Pipeline,ColumnTransformer,ハイパーパラメータ探索,カス\nタム変換器,スタッキング,モデル解釈,予測区間\n05–06 応用編 テキスト分類,不均衡・しきい値・較正,永続化・時系列・ドリフ\nト監視,社会科学実証(所得・住宅・欠損・因果効果・公平性)\n07–08 演習編 社会科学系練習問題集 30 題 + 基礎〜総合ワークブック 50 題(全80 題・実行可能スクリプト&実測出力つき)",
+   "category_label": "統計・因果推論・データ分析"
+  },
   {
    "id": 25176133,
    "concept_id": "25176132",
