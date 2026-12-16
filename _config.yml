@@ -3,3 +3,5 @@ description: "経営とITの融合 — 情報技術・経済学・経営学を�
 url: "https://kklab.mobi"
 baseurl: ""
 markdown: kramdown
+exclude:
+  - scripts

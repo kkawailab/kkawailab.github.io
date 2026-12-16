@@ -16,6 +16,7 @@
   --color-badge-bg:    #eef1f5;  /* 技術バッジ背景 */
   --color-badge-fg:    #1f3a5f;  /* バッジ文字 */
   --color-note-bg:     #f3f1ea;  /* 注記/プレースホルダ帯 */
+  --color-highlight-bg: #eaf0f8; /* 目立たせるカードの淡い紺地 */
 
   /* タイポグラフィ */
   --font-serif: "Noto Serif JP", serif;
@@ -401,6 +402,16 @@ li {
   color: var(--color-ink);
 }
 
+/* 目立たせたいカード（淡い紺地＋紺の上辺） */
+.feature-highlight {
+  background: var(--color-highlight-bg);
+  border-color: var(--color-accent-soft);
+  border-top: 3px solid var(--color-accent);
+}
+.feature-highlight .badge {
+  background: var(--color-surface);
+}
+
 /* ---------- 研究成果: カテゴリ別一覧 ---------- */
 .category {
   margin-bottom: var(--space-5);
@@ -410,6 +421,147 @@ li {
   padding-left: var(--space-1);
   border-left: 3px solid var(--color-accent);
   margin-bottom: var(--space-3);
+}
+
+/* ---------- 項目リスト（プレプリント・公開資料） ---------- */
+.item-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.item {
+  padding: var(--space-2) 0;
+  border-bottom: 1px solid var(--color-line);
+}
+.item:last-child {
+  border-bottom: none;
+}
+.item-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-1) var(--space-2);
+}
+.item-name {
+  font-weight: 700;
+}
+.item-desc {
+  color: var(--color-muted);
+  font-size: 0.95rem;
+  margin: 2px 0 var(--space-1);
+}
+.item-links {
+  font-size: var(--fs-small);
+}
+.item-links a {
+  margin-right: var(--space-2);
+}
+
+/* ---------- プレプリント・公開資料 ---------- */
+[hidden] {
+  display: none !important;
+}
+
+.breadcrumb {
+  font-size: var(--fs-small);
+  color: var(--color-muted);
+  margin: 0 0 var(--space-2);
+}
+
+/* 分類の目次（件数つき） */
+.topic-list {
+  list-style: none;
+  margin: 0 0 var(--space-3);
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  column-gap: var(--space-4);
+}
+.topic-list li {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-2);
+  margin: 0;
+  padding: var(--space-1) 0;
+  border-bottom: 1px solid var(--color-line);
+}
+.count {
+  flex: none;
+  font-family: var(--font-sans);
+  font-size: var(--fs-small);
+  font-weight: 400;
+  color: var(--color-muted);
+  font-variant-numeric: tabular-nums;
+}
+h2 .count {
+  margin-left: var(--space-2);
+}
+
+/* 絞り込み検索 */
+.pub-filter {
+  margin: var(--space-3) 0;
+}
+.pub-filter label {
+  display: block;
+  font-size: var(--fs-small);
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+.pub-filter input {
+  width: 100%;
+  max-width: 32rem;
+  font: inherit;
+  color: var(--color-ink);
+  background: var(--color-surface);
+  border: 1px solid var(--color-line-strong);
+  border-radius: 3px;
+  padding: 6px 12px;
+}
+.pub-filter input:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 1px;
+}
+.pub-hits {
+  min-height: 1.5em;
+  margin: 4px 0 0;
+  font-size: var(--fs-small);
+  color: var(--color-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+/* 分類ごとの一覧（固定ヘッダーに隠れない位置で止める） */
+.pub-section {
+  margin-top: var(--space-5);
+  margin-bottom: 0;
+  scroll-margin-top: 6rem;
+}
+.pub .item-name {
+  overflow-wrap: anywhere;
+}
+.pub-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--space-1);
+  margin: 2px 0 0;
+  font-size: var(--fs-small);
+  color: var(--color-muted);
+  font-variant-numeric: tabular-nums;
+}
+.pub-abstract {
+  margin-top: 4px;
+  font-size: 0.95rem;
+}
+.pub-abstract summary {
+  width: fit-content;
+  cursor: pointer;
+  font-size: var(--fs-small);
+  color: var(--color-accent);
+}
+.pub-abstract p {
+  margin: var(--space-1) 0 0;
+  max-width: 46em;
+  overflow-wrap: anywhere;
 }
 
 /* ---------- 教員紹介 ---------- */
@@ -534,6 +686,9 @@ li {
   .site-footer .container {
     flex-direction: column;
     align-items: flex-start;
+  }
+  .pub-section {
+    scroll-margin-top: 11rem;
   }
 }
 

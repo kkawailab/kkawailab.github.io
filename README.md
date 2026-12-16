@@ -8,13 +8,14 @@
 
 ## サイト構成
 
-4つのページで構成しています。
+5つのページで構成しています。
 
 | ページ | ファイル | 内容 |
 | --- | --- | --- |
 | 研究室紹介 | `index.html` | 研究室の理念・研究テーマ・研究手法、教員紹介（河合勝彦 教授）、所属学生へのメッセージ、関連リンク |
 | 研究アプローチ | `approach.html` | 計算論的思考・システム思考・デザインの融合という方法論的基盤、研究室方針文書（PDF）へのリンク |
-| 研究成果 | `works.html` | 公開しているアプリ・サイト（動くサイト＋カテゴリ別一覧） |
+| 研究成果 | `works.html` | 公開しているアプリ・サイト（動くサイト＋カテゴリ別一覧）と、末尾にプレプリント・公開資料の概要（分類別の件数） |
+| プレプリント・公開資料 | `preprints.html` | Zenodo で DOI を付けて公開している資料の一覧（分類別、概要つき、キーワード絞り込み）。研究成果ページからリンク |
 | 講義 | `lectures.html` | 担当講義の講義サイトへのリンク（情報システム論 `kklab-is2026` / 経営情報 `kklab-mis2026` / 基礎演習Ⅱ `kklab-basic-seminar` / 企業診断ＡＢＣ `kklab-ksabc2026`） |
 
 ## ディレクトリ構成
@@ -24,6 +25,7 @@
 ├── index.html          研究室紹介（トップページ）
 ├── approach.html       研究アプローチ
 ├── works.html          研究成果
+├── preprints.html      プレプリント・公開資料（一覧部分はスクリプトで生成）
 ├── lectures.html       講義（講義サイトへのリンク）
 ├── assets/
 │   └── style.css       全ページ共通のスタイルシート
@@ -31,6 +33,10 @@
 │   └── KKLabPolicy.pdf 研究室方針「AIエージェント経済学の確立に向けて」（第2版・18ページ）
 ├── imgs/               画像
 │   └── mountain.png
+├── _data/
+│   └── zenodo_publications.json   Zenodo の公開業績データ（一覧の元データ。サイトには出力されない）
+├── scripts/
+│   └── build_preprints.py         上のデータから一覧を生成（サイトには出力されない）
 ├── _config.yml         Jekyll 設定（タイトル・説明など）
 ├── CNAME               カスタムドメイン設定（kklab.mobi）
 └── .github/workflows/
@@ -59,9 +65,28 @@ python3 -m http.server 8000
 
 - **デザインの調整**: `assets/style.css` 冒頭の `:root` にある CSS 変数（色・余白・フォントサイズ）を編集します。
 - **研究成果の追加**: `works.html` の「動くサイト」「カテゴリ別一覧」とも、`<article class="card feature">` をコピーして編集します（カテゴリ別一覧ではタイトルを `<h4>` にします）。
+- **プレプリント・公開資料の更新**: 下の「プレプリント・公開資料の更新」を参照してください。`preprints.html` と `works.html` の目印コメント（`ZENODO-LIST` / `ZENODO-SUMMARY`）の間は生成されるので、手で編集しないでください。
 - **講義の追加**: `lectures.html` の `<article class="card feature">` をコピーし、講義名・説明・リンク先（講義サイトと GitHub リポジトリ）を書き換えます。
 - **研究室方針文書の更新**: 新しい版の PDF を `docs/KKLabPolicy.pdf` に上書きし、`approach.html` の「研究室方針文書」カードにあるバッジ（版・年月・ページ数）を書き換えます。トップページ `index.html` からも同じ PDF にリンクしています。
-- **共通部分（ヘッダー/フッター）**: テンプレート機構がないため、変更時は 4 ページすべてに同じ修正を反映してください。
+- **共通部分（ヘッダー/フッター）**: テンプレート機構がないため、変更時は 5 ページすべてに同じ修正を反映してください。
+
+## プレプリント・公開資料の更新
+
+一覧の元データは、非公開リポジトリ `kklab-my-zenodo` が生成する `public/publications.json` です。
+Zenodo に新しい資料を公開したら、次の順で更新します。
+
+```bash
+# 1. kklab-my-zenodo 側でデータを作り直す
+python3 scripts/fetch.py
+python3 scripts/build.py
+
+# 2. このリポジトリ側で一覧を作り直す（データを _data/ にコピーし、2 つのページを書き換える）
+python3 scripts/build_preprints.py ../kklab-my-zenodo/public/publications.json
+```
+
+- 渡すのは `public/publications.json` だけです。非公開分（`private/unpublished.json`）を渡すと、スクリプトは何も書かずに中断します。
+- 同じタイトルで別レコードとして公開されている資料は、新しいほうだけを掲載します（実行時にまとめた資料を表示します）。
+- 分類と各資料の割り当ては `kklab-my-zenodo` の `classification.json` で管理しています。
 
 ## デプロイ
 
@@ -69,6 +94,9 @@ python3 -m http.server 8000
 
 ## 更新履歴
 
+- **2026-12-17** — プレプリント・公開資料の一覧を 2026-12-17 時点の Zenodo データで更新（211 件 → 212 件。「統計・因果推論・データ分析」に「scikit-learnチュートリアル全集」を追加）。
+- **2026-12-17** — 研究成果ページ（`works.html`）のカテゴリ別一覧「チュートリアル / 教材サイト」に、個人サイト（<https://katzkawai.org/>）のバイブコーディング作品集のパネルを追加。目立たせるため、淡い紺地と紺の上辺を持つ `.feature-highlight` を共通 CSS に追加して適用。
+- **2026-12-17** — Zenodo で公開している資料 211 件を載せた「プレプリント・公開資料」ページ（`preprints.html`）を追加（分類別、概要つき、キーワード絞り込み）。研究成果ページ（`works.html`）の末尾に概要と分類別の件数を掲載。一覧は `scripts/build_preprints.py` で `_data/zenodo_publications.json` から生成。
 - **2026-12-17** — 研究成果ページ（`works.html`）のカテゴリ別一覧を、動くサイトと同じパネル（カード）形式に変更。共通 CSS（`assets/style.css`）からリスト形式用のスタイルを削除し、カテゴリ見出しにアクセントの縦線を追加。
 - **2026-12-17** — 研究成果ページ（`works.html`）のカテゴリ別一覧から「アプリ / ツール」セクション（国土交通データ MCP サーバー、reveal.js プレゼンテーション、Dynamic Clock、FastAPI メモアプリ）を削除。
 - **2026-12-17** — 研究成果ページ（`works.html`）の「注目の成果」を「動くサイト」に改名。「トロッコ問題」を動くサイトへ移し、「e-Stat 統計データ可視化アプリ」をカテゴリ別一覧の「e-Stat / 公的統計データ分析」へ移動（項目がなくなった「シミュレーション / 計算社会科学」カテゴリは削除）。
