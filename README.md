@@ -94,6 +94,7 @@ python3 scripts/build_preprints.py ../kklab-my-zenodo/public/publications.json
 
 ## 更新履歴
 
+- **2026-12-17** — 研究成果ページ（`works.html`）の「動くサイト」に「歩道橋問題」（footbridge-problem）、「愛知県 学校マップ」（GIS_Schools）、「最低賃金マップ 2024」（min_wage）のパネルを追加。
 - **2026-12-17** — プレプリント・公開資料の一覧を 2026-12-17 時点の Zenodo データで更新（211 件 → 212 件。「統計・因果推論・データ分析」に「scikit-learnチュートリアル全集」を追加）。
 - **2026-12-17** — 研究成果ページ（`works.html`）のカテゴリ別一覧「チュートリアル / 教材サイト」に、個人サイト（<https://katzkawai.org/>）のバイブコーディング作品集のパネルを追加。目立たせるため、淡い紺地と紺の上辺を持つ `.feature-highlight` を共通 CSS に追加して適用。
 - **2026-12-17** — Zenodo で公開している資料 211 件を載せた「プレプリント・公開資料」ページ（`preprints.html`）を追加（分類別、概要つき、キーワード絞り込み）。研究成果ページ（`works.html`）の末尾に概要と分類別の件数を掲載。一覧は `scripts/build_preprints.py` で `_data/zenodo_publications.json` から生成。
