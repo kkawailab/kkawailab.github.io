@@ -16,6 +16,7 @@
   --color-badge-bg:    #eef1f5;  /* 技術バッジ背景 */
   --color-badge-fg:    #1f3a5f;  /* バッジ文字 */
   --color-note-bg:     #f3f1ea;  /* 注記/プレースホルダ帯 */
+  --color-highlight-bg: #eaf0f8; /* 目立たせるカードの淡い紺地 */
 
   /* タイポグラフィ */
   --font-serif: "Noto Serif JP", serif;
@@ -399,6 +400,16 @@ li {
 .feature .desc {
   flex: 1;
   color: var(--color-ink);
+}
+
+/* 目立たせたいカード（淡い紺地＋紺の上辺） */
+.feature-highlight {
+  background: var(--color-highlight-bg);
+  border-color: var(--color-accent-soft);
+  border-top: 3px solid var(--color-accent);
+}
+.feature-highlight .badge {
+  background: var(--color-surface);
 }
 
 /* ---------- 研究成果: カテゴリ別一覧 ---------- */
