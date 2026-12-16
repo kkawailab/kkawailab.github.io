@@ -94,6 +94,7 @@ python3 scripts/build_preprints.py ../kklab-my-zenodo/public/publications.json
 
 ## 更新履歴
 
+- **2026-12-17** — トップページ（`index.html`）の教員の所属を「名古屋市立大学大学院経済学研究科」に変更。
 - **2026-12-17** — 研究成果ページ（`works.html`）の「動くサイト」に「歩道橋問題」（footbridge-problem）、「愛知県 学校マップ」（GIS_Schools）、「最低賃金マップ 2024」（min_wage）のパネルを追加。
 - **2026-12-17** — プレプリント・公開資料の一覧を 2026-12-17 時点の Zenodo データで更新（211 件 → 212 件。「統計・因果推論・データ分析」に「scikit-learnチュートリアル全集」を追加）。
 - **2026-12-17** — 研究成果ページ（`works.html`）のカテゴリ別一覧「チュートリアル / 教材サイト」に、個人サイト（<https://katzkawai.org/>）のバイブコーディング作品集のパネルを追加。目立たせるため、淡い紺地と紺の上辺を持つ `.feature-highlight` を共通 CSS に追加して適用。
