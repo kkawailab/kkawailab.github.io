@@ -94,6 +94,7 @@ python3 scripts/build_preprints.py ../kklab-my-zenodo/public/publications.json
 
 ## 更新履歴
 
+- **2026-12-20** — 全ページのナビゲーションに「MIS雑記帳」（<https://kklab.jp/>）への外部リンクを追加。
 - **2026-12-17** — 研究成果ページ（`works.html`）の「SQLite チュートリアル」から、リンク切れ（404）になっていた「デモを見る」ボタンを削除。
 - **2026-12-17** — トップページ（`index.html`）の教員の所属を「名古屋市立大学大学院経済学研究科」に変更。
 - **2026-12-17** — 研究成果ページ（`works.html`）の「動くサイト」に「歩道橋問題」（footbridge-problem）、「愛知県 学校マップ」（GIS_Schools）、「最低賃金マップ 2024」（min_wage）のパネルを追加。

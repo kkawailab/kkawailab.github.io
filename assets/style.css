@@ -534,7 +534,7 @@ h2 .count {
 .pub-section {
   margin-top: var(--space-5);
   margin-bottom: 0;
-  scroll-margin-top: 6rem;
+  scroll-margin-top: 8rem;
 }
 .pub .item-name {
   overflow-wrap: anywhere;
@@ -669,6 +669,9 @@ h2 .count {
   }
   .nav-wrap {
     padding: var(--space-2);
+  }
+  .site-nav {
+    gap: var(--space-1) 0.85rem;
   }
   .hero {
     padding: var(--space-5) 0 var(--space-4);
