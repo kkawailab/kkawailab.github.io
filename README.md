@@ -17,7 +17,7 @@
 | 研究成果 | `works.html` | 公開しているアプリ・サイト（動くサイト＋カテゴリ別一覧）と、末尾にプレプリント・公開資料の概要（分類別の件数） |
 | プレプリント・公開資料 | `preprints.html` | Zenodo で DOI を付けて公開している資料の一覧（分類別、概要つき、キーワード絞り込み）。研究成果ページからリンク |
 | 講義 | `lectures.html` | 担当講義の講義サイトへのリンク（情報システム論 `kklab-is2026` / 経営情報 `kklab-mis2026` / 基礎演習Ⅱ `kklab-basic-seminar` / 企業診断ＡＢＣ `kklab-ksabc2026`） |
-| 教育資料 | `materials.html` | 公開資料のうち、教育利用のために作成された一部のものを紹介（資料は準備中） |
+| 教育資料 | `materials.html` | 公開資料のうち、教育利用のために作成された一部のものを分野別（計算経済学（ミクロ）／計算経済学（マクロ）／人口経済学／経営情報システム）に紹介（資料は準備中） |
 
 ## ディレクトリ構成
 
@@ -69,7 +69,7 @@ python3 -m http.server 8000
 - **研究成果の追加**: `works.html` の「動くサイト」「カテゴリ別一覧」とも、`<article class="card feature">` をコピーして編集します（カテゴリ別一覧ではタイトルを `<h4>` にします）。
 - **プレプリント・公開資料の更新**: 下の「プレプリント・公開資料の更新」を参照してください。`preprints.html` と `works.html` の目印コメント（`ZENODO-LIST` / `ZENODO-SUMMARY`）の間は生成されるので、手で編集しないでください。
 - **講義の追加**: `lectures.html` の `<article class="card feature">` をコピーし、講義名・説明・リンク先（講義サイトと GitHub リポジトリ）を書き換えます。
-- **教育資料の追加**: `materials.html` の「準備中」の段落を `<div class="grid-2">` に置き換え、`lectures.html` と同じ形式の `<article class="card feature">` を並べます。
+- **教育資料の追加**: `materials.html` の該当する分野の「準備中」の段落を `<div class="grid-2">` に置き換え、`lectures.html` と同じ形式の `<article class="card feature">` を並べます。
 - **研究室方針文書の更新**: 新しい版の PDF を `docs/KKLabPolicy.pdf` に上書きし、`approach.html` の「研究室方針文書」カードにあるバッジ（版・年月・ページ数）を書き換えます。トップページ `index.html` からも同じ PDF にリンクしています。
 - **共通部分（ヘッダー/フッター）**: テンプレート機構がないため、変更時は 6 ページすべてに同じ修正を反映してください。
 
@@ -97,6 +97,7 @@ python3 scripts/build_preprints.py ../kklab-my-zenodo/public/publications.json
 
 ## 更新履歴
 
+- **2026-12-23** — 教育資料ページ（`materials.html`）に分野別の区分け（計算経済学（ミクロ）、計算経済学（マクロ）、人口経済学、経営情報システム）を追加。
 - **2026-12-23** — 教育資料ページ（`materials.html`）を追加し、全ページのナビゲーションに「教育資料」を追加（資料は後日掲載）。
 - **2026-12-20** — 全ページのナビゲーションとフッターに「MIS雑記帳」（<https://kklab.jp/>）への外部リンクを追加。
 - **2026-12-17** — 研究成果ページ（`works.html`）の「SQLite チュートリアル」から、リンク切れ（404）になっていた「デモを見る」ボタンを削除。
