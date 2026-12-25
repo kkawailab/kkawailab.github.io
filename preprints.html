@@ -50,7 +50,7 @@
     <p class="note">ここに掲載している資料は、いずれも査読を経ていません。著者は河合 勝彦（名古屋市立大学大学院経済学研究科、ORCID <a href="https://orcid.org/0000-0002-2811-3336" target="_blank" rel="noopener noreferrer">0000-0002-2811-3336</a>）です。複数の版がある資料は最新版を掲載しています。</p>
 
     <!-- ZENODO-LIST:BEGIN -->
-    <p class="muted">全 212 件（2026-12-17 現在）。種別の内訳: テクニカルノート 171 件、ワーキングペーパー 24 件、書籍 15 件、データペーパー 1 件、プレプリント 1 件。</p>
+    <p class="muted">全 216 件（2026-12-25 現在）。種別の内訳: テクニカルノート 175 件、ワーキングペーパー 24 件、書籍 15 件、データペーパー 1 件、プレプリント 1 件。</p>
     <div class="pub-filter" id="pub-filter" hidden>
       <label for="pub-q">キーワードで絞り込み</label>
       <input type="search" id="pub-q" placeholder="例: Mesa、ゲーム理論、e-Stat" autocomplete="off">
@@ -69,7 +69,7 @@
       <li><a href="#coding-agent">AIコーディングエージェント・CLI</a><span class="count">23 件</span></li>
       <li><a href="#llm-api">LLM API・モデル推論サービス</a><span class="count">16 件</span></li>
       <li><a href="#cloud-gpu">クラウド計算・GPU</a><span class="count">10 件</span></li>
-      <li><a href="#web">Web・アプリ開発/デプロイ/データベース</a><span class="count">29 件</span></li>
+      <li><a href="#web">Web・アプリ開発/デプロイ/データベース</a><span class="count">33 件</span></li>
       <li><a href="#tools">プログラミング入門・開発ツール・教材環境</a><span class="count">10 件</span></li>
     </ul>
     </nav>
@@ -1016,9 +1016,29 @@
     </section>
 
     <section class="pub-section" id="web" aria-labelledby="web-h">
-      <h2 id="web-h">Web・アプリ開発/デプロイ/データベース<span class="count">29 件</span></h2>
+      <h2 id="web-h">Web・アプリ開発/デプロイ/データベース<span class="count">33 件</span></h2>
       <p class="muted">FastAPI・Cloudflare・Render・Railway・Docker・Turso などによる Web アプリの開発・公開とデータベース。</p>
       <ul class="item-list">
+      <li class="item pub">
+        <div class="item-head"><a class="item-name" href="https://doi.org/10.5281/zenodo.25615475" target="_blank" rel="noopener noreferrer">Web アプリ開発に役立つ API 利用ガイド:Python と uv で試す 145 の API(第2版)</a><span class="badge">テクニカルノート</span></div>
+        <p class="pub-meta"><time datetime="2026-12-25">2026-12-25</time><span>・</span>doi:10.5281/zenodo.25615475</p>
+        <details class="pub-abstract"><summary>概要</summary><p>Web アプリケーションの開発に役立つ 145 の API を紹介し、それぞれについて Python による短いサンプルスクリプトと、その実行結果を示した利用ガイドです(PDF、206ページ)。</p><p>冒頭で実行環境の整備と Web API の基礎・運用の要点をまとめたうえで、API を次の 3 部に分けて解説します。</p><p>第I部 日本国内の API(64種):法令・統計・法人・住所・気象・防災・交通・学術・決済・業務システムなど。複数の API を組み合わせる応用例と、100 を超える国内サービスの総覧も収録</p><p>第II部 海外・汎用の無償 API(30種)</p><p>第III部 海外・汎用の有償 API(51種、無料枠ありを含む)</p><p>スクリプトはすべて PEP 723 のインラインメタデータ形式で書かれており、パッケージ管理ツール uv を使えば uv run の一行で実行できます。API キーなしで実行できるものや筆者が認証情報を保有しているものは、実際に実行した出力を掲載しています。認証情報がなく未実行のものは、その旨を示しています。</p><p>2026年10月9日 初版発行、2026年12月25日 第2版発行。料金体系・無料枠・利用規約は変わることがあるため、採用前に各公式サイトで最新の条件を確認してください。</p></details>
+      </li>
+      <li class="item pub">
+        <div class="item-head"><a class="item-name" href="https://doi.org/10.5281/zenodo.25583156" target="_blank" rel="noopener noreferrer">FastAPIとRenderで作るはじめてのAPI:おみくじで学ぶ公開入門(本編・別冊)</a><span class="badge">テクニカルノート</span></div>
+        <p class="pub-meta"><time datetime="2026-12-24">2026-12-24</time><span>・</span>doi:10.5281/zenodo.25583156</p>
+        <details class="pub-abstract"><summary>概要</summary><p>FastAPIとRenderを使ったAPIの作り方と公開の仕方を説明する、入門者向けの教材です。本編と別冊の2つのPDFからなります。</p><p>本編「FastAPIとRenderで作るはじめてのAPI:おみくじで学ぶ公開入門」(render-omikuji-api.pdf、34ページ)</p><p>Pythonで「おみくじを引くAPI」を作り、インターネットに公開するまでを、順を追って説明します。APIを作るのがはじめての人を対象とし、プログラミングの経験は、変数と関数が何かを知っている程度で足ります。前半では、FastAPIを使ってAPIを1つのファイルに書き、uvを使って手元のパソコンで動かします。中盤では、Render CLIを使って、このAPIをRenderの無料プランで公開します。同じ作業をコーディングエージェントに任せる方法も示します。後半では、Claude Code、Codex、Antigravity CLI(agy)からAPIを呼び出します。最後に、APIキーで利用者を限る方法を説明します。</p><p>別冊「6つの例で学ぶAPIづくり」(render-api-examples.pdf、38ページ)</p><p>本編を終えた人のための続きの教材です。積立の計算、クイズ、需要と供給、服装の提案、投票、最後通牒ゲームという6つのAPIを、やさしい順に作ります。入力の確かめ方、自動テスト、POST、外部のAPIの利用、データベース、複数の人が関わる手順の管理を、1つずつ身につけます。最後に、6つのAPIをコーディングエージェントから呼び出します。</p></details>
+      </li>
+      <li class="item pub">
+        <div class="item-head"><a class="item-name" href="https://doi.org/10.5281/zenodo.25583141" target="_blank" rel="noopener noreferrer">Supabaseで作るはじめてのAPI:おみくじで学ぶ入門チュートリアル(本編・別冊2冊)</a><span class="badge">テクニカルノート</span></div>
+        <p class="pub-meta"><time datetime="2026-12-24">2026-12-24</time><span>・</span>doi:10.5281/zenodo.25583141</p>
+        <details class="pub-abstract"><summary>概要</summary><p>Supabaseを使ったAPIの作り方を説明する、初心者向けの教材です。本編と2冊の別冊、合わせて3つのPDFからなります。</p><p>本編「Supabaseで作るはじめてのAPI:おみくじで学ぶ入門チュートリアル」(supabase-omikuji-api.pdf、35ページ)</p><p>「おみくじを引くAPI」を作り、インターネットから呼び出せるようにするまでを、順を追って説明します。基本編では、SQLを2つ実行するだけで動くAPIを作り、curl、Python、Webページから呼び出します。次に、Claude CodeやCodexなどのコーディングエージェントにこのAPIを使わせるためのプロンプト例や設定方法を示します。発展編では、確率の調整と集計、1日1回の制限、Edge Function、生成AIとの組み合わせへと進み、最後に公開前の安全確認と練習問題で知識を定着させます。</p><p>別冊「授業と研究で使える11の例」(supabase-api-examples.pdf、44ページ)</p><p>前半では、授業アンケート、小テスト、数当てゲーム、実験の群分け、面談の予約、統計データの中継、講義資料の検索という7つのAPIを作ります。後半では、本編で作ったおみくじAPIを、Slack、LINE、スプレッドシート、RとPythonから使います。すべての例に、コーディングエージェントに改良を頼むためのプロンプトを付けました。</p><p>別冊「Supabase CLI入門」(supabase-cli-tutorial.pdf、23ページ)</p><p>同じおみくじAPIを、公式のコマンドラインツールSupabase CLI(バージョン3.8.0)で作り直します。自分のパソコンの中で試し、変更をマイグレーションとして記録し、テストで確かめてからクラウドに反映する流れを説明します。後半では、この流れをコーディングエージェントに任せる方法を、任せる範囲の決め方、仕様書(AGENTS.md)と権限の設定、4つのプロンプト例と試した結果とともに示します。</p></details>
+      </li>
+      <li class="item pub">
+        <div class="item-head"><a class="item-name" href="https://doi.org/10.5281/zenodo.25583001" target="_blank" rel="noopener noreferrer">おみくじAPIを作って公開し、コーディングエージェントから利用する(本編・別冊)</a><span class="badge">テクニカルノート</span></div>
+        <p class="pub-meta"><time datetime="2026-12-24">2026-12-24</time><span>・</span>doi:10.5281/zenodo.25583001</p>
+        <details class="pub-abstract"><summary>概要</summary><p>「経営情報システム実習」のための教材で、本編と別冊の2冊からなる。基礎的なプログラミングを経験した学部生を対象とする。</p><p>本編『おみくじAPIを作って公開し、コーディングエージェントから利用する』(omikuji_api_tutorial_ja.pdf、49ページ、2026年12月23日版):おみくじを引く小さなAPIをCloudflare WorkersとJavaScriptで実装・テスト・公開し、OpenAPIの仕様を通じてコーディングエージェントから呼び出す。エージェントの回答を通信記録と照合し、結果の正しさを自分で検証する方法を学ぶ。90分授業3回の構成。</p><p>別冊『APIの活用例集』(omikuji_api_casebook_ja.pdf、43ページ、2026年12月24日版):自作API 3例(発表順・班分けの抽選、レポートの締切判定、備品の予約)と公開API 5例(文献の実在確認、郵便番号、地名、法令番号、天気)を取り上げ、本編と同じ方法で結果を確かめる。</p></details>
+      </li>
       <li class="item pub">
         <div class="item-head"><a class="item-name" href="https://doi.org/10.5281/zenodo.24662037" target="_blank" rel="noopener noreferrer">Cloudflare CLI(cf)と cloudflared 入門</a><span class="badge">テクニカルノート</span></div>
         <p class="pub-meta"><time datetime="2026-11-29">2026-11-29</time><span>・</span>doi:10.5281/zenodo.24662037</p>
