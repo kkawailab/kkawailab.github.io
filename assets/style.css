@@ -101,7 +101,9 @@ strong {
 .container {
   max-width: var(--maxw);
   margin: 0 auto;
-  padding: 0 var(--space-3);
+  /* 上下は指定しない（main の上下の余白を打ち消さないため） */
+  padding-left: var(--space-3);
+  padding-right: var(--space-3);
 }
 
 /* スキップリンク */
@@ -188,6 +190,7 @@ strong {
   background: var(--color-surface);
   border-bottom: var(--border-thin);
   padding: var(--space-6) 0 var(--space-5);
+  margin-bottom: 0; /* 下の間隔は main の余白でとる */
 }
 .hero .eyebrow {
   font-size: var(--fs-small);
@@ -691,7 +694,8 @@ main > section,
 /* ---------- レスポンシブ ---------- */
 @media (max-width: 768px) {
   .container {
-    padding: 0 var(--space-2);
+    padding-left: var(--space-2);
+    padding-right: var(--space-2);
   }
   .nav-wrap {
     padding: var(--space-2);
