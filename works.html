@@ -35,7 +35,6 @@
         <a href="/approach.html">研究アプローチ</a>
         <a href="/works.html" class="current" aria-current="page">研究成果</a>
         <a href="/lectures.html">講義</a>
-        <a href="/materials.html">教育資料</a>
         <a href="https://ideamarkets.info/" target="_blank" rel="noopener noreferrer">ゼミブログ</a>
         <a href="https://kklab.mobi/kklab-blog/" target="_blank" rel="noopener noreferrer">新ゼミブログ</a>
         <a href="https://kklab.jp/" target="_blank" rel="noopener noreferrer">MIS雑記帳</a>
@@ -45,7 +44,16 @@
 
   <main id="main" class="container">
     <h1 class="page-title">研究成果</h1>
-    <p class="lead-text">研究や教育の成果を、「動くアプリ・サイト」とプレプリント・公開資料の両方で公開しています。アプリやサイトはブラウザから、資料は DOI からすぐに開けます。</p>
+    <p class="lead-text">研究と教育の成果として、動くアプリ・サイト、教育資料、プレプリント・公開資料を紹介しています。アプリやサイトはブラウザからすぐに開けます。教育資料は、公開資料のうち教育向けのものを分野別にまとめたもので、プレプリント・公開資料とあわせて、DOI のリンクから読むことができます。</p>
+
+    <nav aria-label="このページの目次">
+      <ul class="topic-list">
+        <li><a href="#featured">動くサイト</a></li>
+        <li><a href="#categories">見えるサイト</a></li>
+        <li><a href="#materials">教育資料</a></li>
+        <li><a href="#preprints">プレプリント・公開資料</a></li>
+      </ul>
+    </nav>
 
     <section id="featured" aria-labelledby="featured-h">
       <h2 id="featured-h">動くサイト</h2>
@@ -115,7 +123,7 @@
     </section>
 
     <section id="categories" aria-labelledby="categories-h">
-      <h2 id="categories-h">カテゴリ別一覧</h2>
+      <h2 id="categories-h">見えるサイト</h2>
 
       <div class="category">
         <h3>データ可視化サンプル集</h3>
@@ -286,6 +294,423 @@
       <p class="muted" style="margin-top: var(--space-3);">ここで紹介しているのは一部です。すべての公開リポジトリは <a href="https://github.com/orgs/kkawailab/repositories" target="_blank" rel="noopener noreferrer">GitHub（kkawailab）</a> でご覧いただけます。</p>
     </section>
 
+    <section id="materials" aria-labelledby="materials-h">
+      <h2 id="materials-h">教育資料</h2>
+      <p>公開資料のうち、教育利用のために作成された一部のものを分野別に紹介します。分野名を押すと、資料の一覧が開きます。公開資料の全体は、<a href="/preprints.html">プレプリント・公開資料</a>のページをご覧ください。</p>
+
+      <!--
+        資料の追加方法:
+        該当する分野の <article class="card feature"> をコピーし、タイトル・種別・説明文・DOI のリンクを書き換えてください。分野の見出しの件数も更新してください。
+        分野の追加方法:
+        <details class="fold"> をコピーして、id・見出し・件数を書き換えてください。
+      -->
+      <details class="fold" id="micro">
+        <summary><h3>計算経済学（ミクロ）</h3><span class="count">5 件</span></summary>
+        <div class="grid">
+          <article class="card feature">
+            <h4>Python で学ぶ計算経済学</h4>
+            <p class="badges"><span class="badge">書籍</span></p>
+            <p class="desc">理論を「読む」だけでなく「書いて、動かして、確かめる」ための教科書です。ミクロ・マクロ・データ分析の3分野を、同じ Python 環境で学びます。</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.19177901" target="_blank" rel="noopener noreferrer">資料を開く</a>
+            </div>
+          </article>
+
+          <article class="card feature">
+            <h4>計算実験で学ぶメカニズムデザイン入門編</h4>
+            <p class="badges"><span class="badge">テクニカルノート</span></p>
+            <p class="desc">ミクロ経済学と初歩のゲーム理論を学び終えた学部生向けの入門編です。オークション、マッチング、混雑課金など8つの応用例を、小さな数値例と Python の計算実験で解説します。</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.23004487" target="_blank" rel="noopener noreferrer">資料を開く</a>
+            </div>
+          </article>
+
+          <article class="card feature">
+            <h4>計算実験で学ぶメカニズムデザイン</h4>
+            <p class="badges"><span class="badge">テクニカルノート</span></p>
+            <p class="desc">入門編と同じ8つの題材について、数理的な基礎を解説し、Python の計算実験で理論的な性質を確かめる発展編です。</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.19177799" target="_blank" rel="noopener noreferrer">資料を開く</a>
+            </div>
+          </article>
+
+          <article class="card feature">
+            <h4>限界収入生産物を野球の労働市場で学ぶ</h4>
+            <p class="badges"><span class="badge">テクニカルノート</span></p>
+            <p class="desc">メジャーリーグの選手市場を題材に、限界収入生産物の考え方を学びます。途中の式変形を省かずに導出し、実際のデータを使った手順を Python で再現します。</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.23008121" target="_blank" rel="noopener noreferrer">資料を開く</a>
+            </div>
+          </article>
+
+          <article class="card feature">
+            <h4>パーソナルファイナンスの計算経済学</h4>
+            <p class="badges"><span class="badge">書籍</span></p>
+            <p class="desc">就職、消費、貯蓄、住宅、退職など、人生の節目の意思決定を経済モデルとして組み立て、計算実験を通じて考える教科書です。</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.24915243" target="_blank" rel="noopener noreferrer">資料を開く</a>
+            </div>
+          </article>
+        </div>
+      </details>
+      <details class="fold" id="macro">
+        <summary><h3>計算経済学（マクロ）</h3><span class="count">4 件</span></summary>
+        <div class="grid">
+          <article class="card feature">
+            <h4>エージェントを作りながら学ぶ経済学</h4>
+            <p class="badges"><span class="badge">書籍</span></p>
+            <p class="desc">ミクロ・マクロ経済学の各トピックを、動くエージェントを書いて確かめながら学ぶ教科書です。古典的なモデル、強化学習、LLM の3種類のエージェントを扱います。</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.24913427" target="_blank" rel="noopener noreferrer">資料を開く</a>
+            </div>
+          </article>
+
+          <article class="card feature">
+            <h4>Manim で動かす経済学</h4>
+            <p class="badges"><span class="badge">テクニカルノート</span></p>
+            <p class="desc">Python で数学アニメーションを作る Manim の入門です。IS-LM、AD-AS、ソロー・モデルや需要と供給など、経済学を題材にした33本のサンプルを収録しています。</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.23008286" target="_blank" rel="noopener noreferrer">資料を開く</a>
+            </div>
+          </article>
+
+          <article class="card feature">
+            <h4>政府を含めた開放経済 CGE モデルによる税制・貿易政策の分析</h4>
+            <p class="badges"><span class="badge">テクニカルノート</span></p>
+            <p class="desc">政府部門を含む小国開放経済の一般均衡（CGE）モデルを作り、税制・貿易政策の効果を数値例で比べます。較正や比較静学など、モデルの扱い方の確認にも使えます。</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.18476800" target="_blank" rel="noopener noreferrer">資料を開く</a>
+            </div>
+          </article>
+
+          <article class="card feature">
+            <h4>2 部門 OLG モデルにおける部門間生産性ショックの動学分析</h4>
+            <p class="badges"><span class="badge">ワーキングペーパー</span></p>
+            <p class="desc">2部門・2世代の重複世代（OLG）モデルで、部門ごとの生産性の変化が経済に与える影響を分析します。Python/JAX と GPU による計算の実装も扱います。</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.19382791" target="_blank" rel="noopener noreferrer">資料を開く</a>
+            </div>
+          </article>
+        </div>
+      </details>
+      <details class="fold" id="population">
+        <summary><h3>人口経済学</h3><span class="count">4 件</span></summary>
+        <div class="grid">
+          <article class="card feature">
+            <h4>e-Stat API 人口推移分析プロジェクト チュートリアル</h4>
+            <p class="badges"><span class="badge">テクニカルノート</span></p>
+            <p class="desc">名古屋市など東海・中部圏の5都市について、1980年から2025年までの人口推移をグラフにします。公的統計データの取得から可視化までを、初学者でも体験できます。</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.21049502" target="_blank" rel="noopener noreferrer">資料を開く</a>
+            </div>
+          </article>
+
+          <article class="card feature">
+            <h4>国勢調査データで学ぶ統計表の再現とデータビジュアライゼーション</h4>
+            <p class="badges"><span class="badge">データペーパー</span></p>
+            <p class="desc">令和7年国勢調査の結果の概要にある全64図表を、Python と R で再現します。人口ピラミッドや地図などを題材に、図表の設計を学びます。</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.23173480" target="_blank" rel="noopener noreferrer">資料を開く</a>
+            </div>
+          </article>
+
+          <article class="card feature">
+            <h4>結婚年齢スケジュール・モデルのエージェントベース実装</h4>
+            <p class="badges"><span class="badge">ワーキングペーパー</span></p>
+            <p class="desc">年齢と周囲の既婚者の割合によって結婚の起こり方が変わるモデルを、Python の Mesa で実装します。未婚化と晩婚化のしくみを計算実験で調べます。</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.18476286" target="_blank" rel="noopener noreferrer">資料を開く</a>
+            </div>
+          </article>
+
+          <article class="card feature">
+            <h4>少子高齢化とAI 導入のシステムダイナミクス分析</h4>
+            <p class="badges"><span class="badge">ワーキングペーパー</span></p>
+            <p class="desc">少子高齢化と AI の導入が、経済成長・年金・所得分配に与える影響を、7つのシナリオの仮想的なシミュレーションで比べます。</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.19393418" target="_blank" rel="noopener noreferrer">資料を開く</a>
+            </div>
+          </article>
+        </div>
+      </details>
+      <details class="fold" id="ai-econ">
+        <summary><h3>AIの経済学</h3><span class="count">3 件</span></summary>
+        <div class="grid">
+          <article class="card feature">
+            <h4>非対称情報・ビッグデータ・ アルゴリズムによる経済的意思決定</h4>
+            <p class="badges"><span class="badge">テクニカルノート</span></p>
+            <p class="desc">企業が予測アルゴリズムで採用を決める物語を題材に、悪意がなくても統計的差別が生じるしくみや、情報収集とプライバシーの衝突を学びます。入門経済学を履修した学部生向けです。</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.23004675" target="_blank" rel="noopener noreferrer">資料を開く</a>
+            </div>
+          </article>
+
+          <article class="card feature">
+            <h4>AI 社会におけるシャープレイ値の基礎</h4>
+            <p class="badges"><span class="badge">テクニカルノート</span></p>
+            <p class="desc">AI を備えた本部が調整の中心となる組織を協力ゲームとして捉え、価値の分け方がどう偏るかを、3つの事例で分析します。</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.19180227" target="_blank" rel="noopener noreferrer">資料を開く</a>
+            </div>
+          </article>
+
+          <article class="card feature">
+            <h4>サービス・IT・デジタル産業をミクロ経済学入門にどう組み込むか</h4>
+            <p class="badges"><span class="badge">テクニカルノート</span></p>
+            <p class="desc">限界費用ゼロのストリーミング・サービスの価格設定や、ライドシェアの手数料と労働供給など、デジタル産業を題材にしたミクロ経済学の教材モデルを、計算実験で再現します。</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.23004997" target="_blank" rel="noopener noreferrer">資料を開く</a>
+            </div>
+          </article>
+        </div>
+      </details>
+      <details class="fold" id="mis">
+        <summary><h3>経営情報システム</h3><span class="count">4 件</span></summary>
+        <div class="grid">
+          <article class="card feature">
+            <h4>A/B テスト実践ガイド</h4>
+            <p class="badges"><span class="badge">テクニカルノート</span></p>
+            <p class="desc">2つのデザイン案のどちらが好まれるかを、データで判定する方法を学びます。たい焼き屋の Web サイトを題材に、理論・実装・実験の三面から解説します。</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.22262787" target="_blank" rel="noopener noreferrer">資料を開く</a>
+            </div>
+          </article>
+
+          <article class="card feature">
+            <h4>PDDL で学ぶビジネス計画入門</h4>
+            <p class="badges"><span class="badge">テクニカルノート</span></p>
+            <p class="desc">AI の自動計画に使われる言語 PDDL の入門です。物流配送、プロジェクト管理、サプライチェーンなど6つの実例で、計画の自動生成を体験します。</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.19343505" target="_blank" rel="noopener noreferrer">資料を開く</a>
+            </div>
+          </article>
+
+          <article class="card feature">
+            <h4>人事アナリティクスにおける回帰モデリング―Handbook of Regression Modeling in People Analytic―学習ガイド</h4>
+            <p class="badges"><span class="badge">テクニカルノート</span></p>
+            <p class="desc">Keith McNulty 著の原書（第2版）の学習ガイドです。各章の要点を日本語でまとめ、Python のサンプルとともに解説します。</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.19339795" target="_blank" rel="noopener noreferrer">資料を開く</a>
+            </div>
+          </article>
+
+          <article class="card feature">
+            <h4>clasp によるGoogle Apps Script開発実践チュートリアル</h4>
+            <p class="badges"><span class="badge">テクニカルノート</span></p>
+            <p class="desc">スプレッドシートのデータ処理、Gmail やカレンダーの自動化、Web アプリの公開などを、動作するサンプルとともに段階的に学びます。</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.21047654" target="_blank" rel="noopener noreferrer">資料を開く</a>
+            </div>
+          </article>
+        </div>
+      </details>
+      <details class="fold" id="stats">
+        <summary><h3>統計・データ分析</h3><span class="count">6 件</span></summary>
+        <div class="grid">
+          <article class="card feature">
+            <h4>ブラウザだけで学ぶ経済・経営統計</h4>
+            <p class="badges"><span class="badge">書籍</span></p>
+            <p class="desc">社会科学系の学生に向けた、全6章のノートブック教材の学習ガイドです。ブラウザ上で、基礎的な計算から統計解析まで段階的に学べます。</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.18438984" target="_blank" rel="noopener noreferrer">資料を開く</a>
+            </div>
+          </article>
+
+          <article class="card feature">
+            <h4>正規分布の理解からはじめる統計理論</h4>
+            <p class="badges"><span class="badge">ワーキングペーパー</span></p>
+            <p class="desc">正規分布を入口に、中心極限定理、推定、仮説検定、回帰モデルへと順に進みます。Python と R の実装例で、図やシミュレーションを再現できます。</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.20317670" target="_blank" rel="noopener noreferrer">資料を開く</a>
+            </div>
+          </article>
+
+          <article class="card feature">
+            <h4>因果推論のための差の差分析(DiD)入門</h4>
+            <p class="badges"><span class="badge">テクニカルノート</span></p>
+            <p class="desc">統計学や計量経済学の前提知識がない読者に向けた入門です。デジタル地域商品券の効果を題材に、Python と R で分析の仕組みを確かめます。</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.24957761" target="_blank" rel="noopener noreferrer">資料を開く</a>
+            </div>
+          </article>
+
+          <article class="card feature">
+            <h4>統計的因果推論 例題集</h4>
+            <p class="badges"><span class="badge">テクニカルノート</span></p>
+            <p class="desc">広告、クーポン、価格、雇用政策など、経済学・マーケティングの問いを題材にした解答付きの例題集です。</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.24960537" target="_blank" rel="noopener noreferrer">資料を開く</a>
+            </div>
+          </article>
+
+          <article class="card feature">
+            <h4>Python と R で学ぶ 日本語テキストマイニング入門</h4>
+            <p class="badges"><span class="badge">テクニカルノート</span></p>
+            <p class="desc">『外交青書 2025』を素材に、形態素解析、共起ネットワーク、TF-IDF などの基本手法を Python と R で実践します。</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.22561863" target="_blank" rel="noopener noreferrer">資料を開く</a>
+            </div>
+          </article>
+
+          <article class="card feature">
+            <h4>scikit-learnチュートリアル全集</h4>
+            <p class="badges"><span class="badge">テクニカルノート</span></p>
+            <p class="desc">Python の基礎から機械学習の実践・応用までを扱うチュートリアル集です。社会科学系の問題を含む、全80題の演習が付いています。</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.25219165" target="_blank" rel="noopener noreferrer">資料を開く</a>
+            </div>
+          </article>
+        </div>
+      </details>
+      <details class="fold" id="ai">
+        <summary><h3>生成AI・AIエージェント</h3><span class="count">5 件</span></summary>
+        <div class="grid">
+          <article class="card feature">
+            <h4>作って理解する AI エージェント入門</h4>
+            <p class="badges"><span class="badge">テクニカルノート</span></p>
+            <p class="desc">AI エージェントの基本ループを自分で作り、同じものをフレームワークで書き直すことで、内部のしくみを理解するチュートリアルです。</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.21251171" target="_blank" rel="noopener noreferrer">資料を開く</a>
+            </div>
+          </article>
+
+          <article class="card feature">
+            <h4>名古屋観光案内 AI エージェントをつくってみよう</h4>
+            <p class="badges"><span class="badge">テクニカルノート</span></p>
+            <p class="desc">条件に合わせて観光プランを作る AI エージェントを、部品を1つずつ作りながら組み立てる入門者向けのチュートリアルです。</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.21482831" target="_blank" rel="noopener noreferrer">資料を開く</a>
+            </div>
+          </article>
+
+          <article class="card feature">
+            <h4>Strands Agents 入門チュートリアル</h4>
+            <p class="badges"><span class="badge">テクニカルノート</span></p>
+            <p class="desc">オープンソースの AI エージェント SDK「Strands Agents」の初学者向け解説です。Python と基本的なコマンドライン操作ができれば読み進められます。</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.21318605" target="_blank" rel="noopener noreferrer">資料を開く</a>
+            </div>
+          </article>
+
+          <article class="card feature">
+            <h4>FastMCP チュートリアル</h4>
+            <p class="badges"><span class="badge">テクニカルノート</span></p>
+            <p class="desc">AI と外部のツールやデータをつなぐ MCP のサーバーとクライアントを、Python の FastMCP で作るための入門です。</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.21229975" target="_blank" rel="noopener noreferrer">資料を開く</a>
+            </div>
+          </article>
+
+          <article class="card feature">
+            <h4>社会科学系の AI コーディング三段階モデル</h4>
+            <p class="badges"><span class="badge">ワーキングペーパー</span></p>
+            <p class="desc">学部専門課程以上の学習者に向けて、AI コーディングの使い方を三段階に整理します。段階ごとの責任範囲や注意点を示し、AI にどこまで任せるかを考える手がかりになります。</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.18476048" target="_blank" rel="noopener noreferrer">資料を開く</a>
+            </div>
+          </article>
+        </div>
+      </details>
+      <details class="fold" id="programming">
+        <summary><h3>プログラミング・Web開発</h3><span class="count">5 件</span></summary>
+        <div class="grid">
+          <article class="card feature">
+            <h4>Python プログラミング入門</h4>
+            <p class="badges"><span class="badge">書籍</span></p>
+            <p class="desc">プログラミング初心者向けの入門テキスト（ドラフト）です。経済学・経営学に関心を持つ学生を想定し、40本のサンプルで基礎からデータ分析、Web まで学びます。</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.19227921" target="_blank" rel="noopener noreferrer">資料を開く</a>
+            </div>
+          </article>
+
+          <article class="card feature">
+            <h4>メモ機能付きカレンダーを作る</h4>
+            <p class="badges"><span class="badge">テクニカルノート</span></p>
+            <p class="desc">日付ごとに予定やメモを残せるカレンダーを、FastAPI でゼロから作ります。自分でコードを書く手順と、AI に作らせる手順を並べて解説しています。</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.21017643" target="_blank" rel="noopener noreferrer">資料を開く</a>
+            </div>
+          </article>
+
+          <article class="card feature">
+            <h4>FastAPI 入門チュートリアル</h4>
+            <p class="badges"><span class="badge">テクニカルノート</span></p>
+            <p class="desc">Python 製の Web API フレームワーク FastAPI を、プログラミング初学者でも段階的に理解できるよう、基礎から解説します。</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.21017594" target="_blank" rel="noopener noreferrer">資料を開く</a>
+            </div>
+          </article>
+
+          <article class="card feature">
+            <h4>PWA(Progressive Web App)入門</h4>
+            <p class="badges"><span class="badge">テクニカルノート</span></p>
+            <p class="desc">シンプルなメモアプリを題材に、普通の Web ページを、インストールできてオフラインでも動くアプリへ育てていきます。</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.22249040" target="_blank" rel="noopener noreferrer">資料を開く</a>
+            </div>
+          </article>
+
+          <article class="card feature">
+            <h4>入門者のための marimo チュートリアル</h4>
+            <p class="badges"><span class="badge">テクニカルノート</span></p>
+            <p class="desc">Python のノートブック環境 marimo をはじめて使う人のための入門です。データ分析から教材の公開、共同作業までを扱います。</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.21696112" target="_blank" rel="noopener noreferrer">資料を開く</a>
+            </div>
+          </article>
+        </div>
+      </details>
+      <details class="fold" id="abm">
+        <summary><h3>社会シミュレーション（ABM）</h3><span class="count">5 件</span></summary>
+        <div class="grid">
+          <article class="card feature">
+            <h4>例題で学ぶエージェントベースモデル入門</h4>
+            <p class="badges"><span class="badge">テクニカルノート</span></p>
+            <p class="desc">エージェントベースモデルを知らない読者のための入門書です。感染症の広がりという1つの例題を最初から最後まで作り、考え方・作り方・使い方を学びます。</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.22301179" target="_blank" rel="noopener noreferrer">資料を開く</a>
+            </div>
+          </article>
+
+          <article class="card feature">
+            <h4>計算社会科学 ABM シミュレーション教材 利用ガイド</h4>
+            <p class="badges"><span class="badge">テクニカルノート</span></p>
+            <p class="desc">計算社会科学の主要な概念を、全10テーマのシミュレーションとノートブックで学ぶ教材の利用ガイドです。</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.18990202" target="_blank" rel="noopener noreferrer">資料を開く</a>
+            </div>
+          </article>
+
+          <article class="card feature">
+            <h4>Mesa エージェントベースモデリング チュートリアル</h4>
+            <p class="badges"><span class="badge">テクニカルノート</span></p>
+            <p class="desc">Python のライブラリ Mesa の入門書です。財産の分布とシェリングの分居モデルを例に、基本的な使い方から可視化までを段階的に解説します。</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.18653181" target="_blank" rel="noopener noreferrer">資料を開く</a>
+            </div>
+          </article>
+
+          <article class="card feature">
+            <h4>社会科学のための計算機実験</h4>
+            <p class="badges"><span class="badge">書籍</span></p>
+            <p class="desc">計算社会科学の教科書とスタディガイドです。</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.18476330" target="_blank" rel="noopener noreferrer">資料を開く</a>
+            </div>
+          </article>
+
+          <article class="card feature">
+            <h4>フレンズ・パラドックスの計算実験</h4>
+            <p class="badges"><span class="badge">テクニカルノート</span></p>
+            <p class="desc">「自分の友人の方が自分より友人が多い」という現象を題材に、計算実験による研究の進め方を学ぶ研究ノートです。研究を始める大学院生に向いています。</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.24959852" target="_blank" rel="noopener noreferrer">資料を開く</a>
+            </div>
+          </article>
+        </div>
+      </details>
+    </section>
+
     <section id="preprints" aria-labelledby="preprints-h">
       <h2 id="preprints-h">プレプリント・公開資料</h2>
       <p>研究ノート、ワーキングペーパー、教材などを、研究データリポジトリ Zenodo で DOI を付けて公開しています。いずれも査読を経ていない資料です。</p>
@@ -325,5 +750,17 @@
       <p class="copyright">&copy; 2026 名古屋市立大学 河合勝彦研究室 (KKLab)</p>
     </div>
   </footer>
+
+  <script>
+    // 教育資料の分野へのリンク（#stats など）で開いたときは、その分野の折りたたみを開く
+    (function () {
+      function openTarget() {
+        var el = document.getElementById(location.hash.slice(1));
+        if (el && el.tagName === 'DETAILS') el.open = true;
+      }
+      openTarget();
+      window.addEventListener('hashchange', openTarget);
+    })();
+  </script>
 </body>
 </html>
