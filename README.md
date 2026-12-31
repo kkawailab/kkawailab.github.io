@@ -96,6 +96,7 @@ python3 scripts/build_preprints.py ../kklab-my-zenodo/public/publications.json
 
 ## 更新履歴
 
+- **2026-12-31** — プレプリント・公開資料の一覧を 2026-12-31 時点の Zenodo データで更新（216 件 → 219 件。「AIエージェント開発(フレームワーク・SDK・MCP)」に「FastAPIで作るMCPサーバ入門:社会科学のデータと分析をAIアシスタントに渡す(本編・別冊)」、「クラウド計算・GPU」に「Hugging Face Jobs と Storage Buckets を用いた llm-jp-4.2-8b-thinking バッチ推論実践チュートリアル」、「Web・アプリ開発/デプロイ/データベース」に「Google Antigravity における Web アプリケーションのデプロイガイド」の 3 件を追加）。
 - **2026-12-29** — トップページ（`index.html`）の「関連リンク」を削除。研究室旧サイト・ゼミブログ・GitHub へのリンクは全ページのフッターにあり、研究室方針文書（PDF）へのリンクは同じページの「研究室について」と研究アプローチページ（`approach.html`）にあるため。あわせて、使わなくなった `.inline-links` のスタイルを共通 CSS（`assets/style.css`）から削除。
 - **2026-12-29** — 全ページのナビゲーションとフッターに「研究室だより」（<https://blog.kklab.org/>）への外部リンクを追加。
 - **2026-12-26** — 全ページで、本文の上下の余白が効いていなかった不具合を修正（共通 CSS `assets/style.css`）。ページのタイトルが固定ヘッダーのすぐ下に詰まらないようにした。

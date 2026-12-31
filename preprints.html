@@ -50,7 +50,7 @@
     <p class="note">ここに掲載している資料は、いずれも査読を経ていません。著者は河合 勝彦（名古屋市立大学大学院経済学研究科、ORCID <a href="https://orcid.org/0000-0002-2811-3336" target="_blank" rel="noopener noreferrer">0000-0002-2811-3336</a>）です。複数の版がある資料は最新版を掲載しています。</p>
 
     <!-- ZENODO-LIST:BEGIN -->
-    <p class="muted">全 216 件（2026-12-25 現在）。種別の内訳: テクニカルノート 175 件、ワーキングペーパー 24 件、書籍 15 件、データペーパー 1 件、プレプリント 1 件。</p>
+    <p class="muted">全 219 件（2026-12-31 現在）。種別の内訳: テクニカルノート 178 件、ワーキングペーパー 24 件、書籍 15 件、データペーパー 1 件、プレプリント 1 件。</p>
     <div class="pub-filter" id="pub-filter" hidden>
       <label for="pub-q">キーワードで絞り込み</label>
       <input type="search" id="pub-q" placeholder="例: Mesa、ゲーム理論、e-Stat" autocomplete="off">
@@ -65,11 +65,11 @@
       <li><a href="#stats">統計・因果推論・データ分析</a><span class="count">14 件</span></li>
       <li><a href="#viz">データビジュアライゼーション・公的統計データ</a><span class="count">12 件</span></li>
       <li><a href="#network">ネットワーク分析・グラフ</a><span class="count">5 件</span></li>
-      <li><a href="#agent-dev">AIエージェント開発(フレームワーク・SDK・MCP)</a><span class="count">28 件</span></li>
+      <li><a href="#agent-dev">AIエージェント開発(フレームワーク・SDK・MCP)</a><span class="count">29 件</span></li>
       <li><a href="#coding-agent">AIコーディングエージェント・CLI</a><span class="count">23 件</span></li>
       <li><a href="#llm-api">LLM API・モデル推論サービス</a><span class="count">16 件</span></li>
-      <li><a href="#cloud-gpu">クラウド計算・GPU</a><span class="count">10 件</span></li>
-      <li><a href="#web">Web・アプリ開発/デプロイ/データベース</a><span class="count">33 件</span></li>
+      <li><a href="#cloud-gpu">クラウド計算・GPU</a><span class="count">11 件</span></li>
+      <li><a href="#web">Web・アプリ開発/デプロイ/データベース</a><span class="count">34 件</span></li>
       <li><a href="#tools">プログラミング入門・開発ツール・教材環境</a><span class="count">10 件</span></li>
     </ul>
     </nav>
@@ -604,9 +604,14 @@
     </section>
 
     <section class="pub-section" id="agent-dev" aria-labelledby="agent-dev-h">
-      <h2 id="agent-dev-h">AIエージェント開発(フレームワーク・SDK・MCP)<span class="count">28 件</span></h2>
+      <h2 id="agent-dev-h">AIエージェント開発(フレームワーク・SDK・MCP)<span class="count">29 件</span></h2>
       <p class="muted">Strands Agents・OpenAI Agents SDK・Pydantic AI・Google ADK・MCP などを用いた AI エージェントの設計と実装。</p>
       <ul class="item-list">
+      <li class="item pub">
+        <div class="item-head"><a class="item-name" href="https://doi.org/10.5281/zenodo.25775661" target="_blank" rel="noopener noreferrer">FastAPIで作るMCPサーバ入門:社会科学のデータと分析をAIアシスタントに渡す(本編・別冊)</a><span class="badge">テクニカルノート</span></div>
+        <p class="pub-meta"><time datetime="2026-12-31">2026-12-31</time><span>・</span>doi:10.5281/zenodo.25775661</p>
+        <details class="pub-abstract"><summary>概要</summary><p>FastAPIを使って、データと分析をAIアシスタントに渡すMCPサーバを作るチュートリアルです。本編と別冊の2つのPDFと、サンプル一式からなります。</p><p>本編「FastAPIで作るMCPサーバ入門:社会科学のデータと分析をAIアシスタントに渡す」(tutorial.pdf、49ページ)</p><p>計算とデータの取得をPythonの関数に任せ、AIアシスタントからその関数を呼び出す方法を学びます。FastAPI 0.169.0で加わったapp.mcp()を使い、ジニ係数の計算、社会調査のクロス集計、世界銀行データの取得を行うMCPサーバを順に作ります。同じ関数をWeb APIとしても公開し、AIの回答を手元で検算します。Claude Code、Antigravity CLI(agy)、Codex CLIからの実行例、Web APIとMCPの使い分け、Web UIからの接続条件、Open WebUIとGemini APIを使う授業の構成例も示します。あわせて、認証、公開の手順、回答者の保護、統計の解釈、分析の再現性を扱います。</p><p>別冊「実用サンプル集:暮らしに役立つ7つのMCPサーバ」(daily.pdf、45ページ)</p><p>ごみの収集日、洗濯予報、食品の在庫、家計簿、家電の保証、定期的な家事、防災備蓄の7つのMCPサーバを作り、最後に1つにまとめます。何をサーバに任せるかを決め、実装し、動かし、AIから使うまでの過程を示します。AIにつないで初めて見つかった不具合と、その直し方も記録しました。</p><p>サンプル一式(samples.zip)</p><p>本編(s01〜s09)と別冊(s10〜s19)のPythonスクリプト、自動テスト、練習用のCSVデータ、AIクライアントの設定例、一括検証スクリプトrun_all.shなどを収めています。PythonスクリプトはPEP 723形式なので、必要なライブラリはuv runが自動で用意します。</p><p>本編と別冊には、練習問題と模範解答を付けました。掲載したコマンドの実行結果とAIの回答は、実際に動かして採取したものです。Web UIの設定例は公式資料に基づきます。世界銀行の統計、天気予報、防災備蓄の必要量の目安を除き、例に使うデータはすべて架空です。</p></details>
+      </li>
       <li class="item pub">
         <div class="item-head"><a class="item-name" href="https://doi.org/10.5281/zenodo.23009576" target="_blank" rel="noopener noreferrer">Cloudflare OS 入門</a><span class="badge">テクニカルノート</span></div>
         <p class="pub-meta"><time datetime="2026-09-28">2026-09-28</time><span>・</span>doi:10.5281/zenodo.23009576</p>
@@ -959,9 +964,14 @@
     </section>
 
     <section class="pub-section" id="cloud-gpu" aria-labelledby="cloud-gpu-h">
-      <h2 id="cloud-gpu-h">クラウド計算・GPU<span class="count">10 件</span></h2>
+      <h2 id="cloud-gpu-h">クラウド計算・GPU<span class="count">11 件</span></h2>
       <p class="muted">Hugging Face Jobs・Modal・Google Colab などのクラウド計算資源と GPU による計算社会科学・データサイエンス。</p>
       <ul class="item-list">
+      <li class="item pub">
+        <div class="item-head"><a class="item-name" href="https://doi.org/10.5281/zenodo.25672582" target="_blank" rel="noopener noreferrer">Hugging Face Jobs と Storage Buckets を用いた llm-jp-4.2-8b-thinking バッチ推論実践チュートリアル ―― 日本の景気に関する自由記述アンケート(200件)の構造化分析ワークフロー ――</a><span class="badge">テクニカルノート</span></div>
+        <p class="pub-meta"><time datetime="2026-12-27">2026-12-27</time><span>・</span>doi:10.5281/zenodo.25672582</p>
+        <details class="pub-abstract"><summary>概要</summary><p>国立情報学研究所(NII)大規模言語モデル研究開発センター(LLMC)が公開する国産オープン思考モデル llm-jp/llm-jp-4.2-8b-thinking を用い、Hugging Face Jobs(HF Jobs)とマウントされた Hugging Face Storage Buckets(HF Bucket)を組み合わせてバッチ推論を実行する一連の実践チュートリアルです。</p><p>「最近の日本の景気に関する自由記述アンケート」200人分の合成データを生成してプライベート Bucket に保存し、vLLM による GPU バッチ推論(L40S)でセンチメント・景況感スコア・言及トピック・要約を構造化抽出のうえ、各入力 ID を厳密に保持したまま同一 Bucket へ書き戻して検証する手順を解説しています。さらに付録として、他の日本語対応オープン基盤モデル(Qwen3.5・Qwen3-Swallow・Granite・Gemma 4・Sarashina・Sakana AI・PLaMo)との比較(付録 A)、各開発機関に対する日本政府の補助金・公的支援の現状(付録 B)、および BF16 重みなど主要技術用語をまとめた用語集(付録 C)を収録しています。</p><p>収録ファイル:</p><p>tutorial_hf_jobs_llm_jp_4_2.pdf:日本語 LuaLaTeX チュートリアル本文(A4・21ページ)</p><p>llm-jp-4.2-batch-tutorial-source.zip:合成データ生成スクリプト、HF Jobs 用 vLLM バッチ推論スクリプト、入出力 JSONL サンプルおよび集計サマリー</p></details>
+      </li>
       <li class="item pub">
         <div class="item-head"><a class="item-name" href="https://doi.org/10.5281/zenodo.25176133" target="_blank" rel="noopener noreferrer">Google Colab CLI を用いたJulia 実践チュートリアル</a><span class="badge">書籍</span></div>
         <p class="pub-meta"><time datetime="2026-12-14">2026-12-14</time><span>・</span>doi:10.5281/zenodo.25176133</p>
@@ -1016,9 +1026,14 @@
     </section>
 
     <section class="pub-section" id="web" aria-labelledby="web-h">
-      <h2 id="web-h">Web・アプリ開発/デプロイ/データベース<span class="count">33 件</span></h2>
+      <h2 id="web-h">Web・アプリ開発/デプロイ/データベース<span class="count">34 件</span></h2>
       <p class="muted">FastAPI・Cloudflare・Render・Railway・Docker・Turso などによる Web アプリの開発・公開とデータベース。</p>
       <ul class="item-list">
+      <li class="item pub">
+        <div class="item-head"><a class="item-name" href="https://doi.org/10.5281/zenodo.25681303" target="_blank" rel="noopener noreferrer">Google Antigravity における Web アプリケーションのデプロイガイド — ToDo アプリと Firestore 連携ボードの Google Cloud Run 公開を題材として —</a><span class="badge">テクニカルノート</span></div>
+        <p class="pub-meta"><time datetime="2026-12-27">2026-12-27</time><span>・</span>doi:10.5281/zenodo.25681303</p>
+        <details class="pub-abstract"><summary>概要</summary><p>本稿は、Google Antigravity の公式ドキュメント「Deploy and host apps」(https://antigravity.google/docs/apps/) に基づき、AI コーディングエージェントを活用した Web アプリケーションの Google Cloud Run デプロイ手法を体系的に解説する実践ガイド(全 24 ページ)です。</p><p>リモートエージェント機能からクレジットカード不要・最大 10 アプリ無料で公開できる Antigravity Apps(Google Cloud Starter Tier)の仕組み、カスタム URL .cloud.run および独自カスタムドメインの設定方法、コンテナと Docker の基礎、ローカルセッションから gcloud CLI を用いて標準の Google Cloud プロジェクトへデプロイする手順を比較・整理しています。</p><p>具体的な題材として、実際に構築・公開した 2 つのサンプルアプリケーション(ブラウザ完結型の ToDo アプリおよび Cloud Firestore 連携型の講義・ゼミ向けリアルタイム質問&amp;投票ボード)の設計・デプロイ・実画面スクリーンショットを収録し、初心者向けの入力プロンプト例、API キー管理・データ永続化・認証の設計指針、料金体系と安全対策(--max-instances 制限・一時停止手順)、障害対応・GitHub 連携(CI/CD)・大学環境での運用ヒントまでを一貫してまとめています。</p></details>
+      </li>
       <li class="item pub">
         <div class="item-head"><a class="item-name" href="https://doi.org/10.5281/zenodo.25615475" target="_blank" rel="noopener noreferrer">Web アプリ開発に役立つ API 利用ガイド:Python と uv で試す 145 の API(第2版)</a><span class="badge">テクニカルノート</span></div>
         <p class="pub-meta"><time datetime="2026-12-25">2026-12-25</time><span>・</span>doi:10.5281/zenodo.25615475</p>
