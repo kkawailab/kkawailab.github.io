@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31",
- "count": 219,
+ "generated": "2027-01-01",
+ "count": 220,
  "author": {
   "name": "河合 勝彦",
   "name_en": "Katsuhiko Kawai",
@@ -75,6 +75,35 @@
   }
  ],
  "works": [
+  {
+   "id": 25857205,
+   "concept_id": "25857204",
+   "category": "tools",
+   "title": "Overleaf MCP チュートリアル(別冊:olcli チュートリアル)",
+   "type": "technicalnote",
+   "date": "2027-01-01",
+   "first_date": "2027-01-01",
+   "versions": 1,
+   "doi": "10.5281/zenodo.25857205",
+   "doi_url": "https://doi.org/10.5281/zenodo.25857205",
+   "concept_doi": "10.5281/zenodo.25857204",
+   "url": "https://zenodo.org/records/25857205",
+   "license": "cc-by-4.0",
+   "keywords": [
+    "Overleaf",
+    "MCP",
+    "Model Context Protocol",
+    "Claude Code",
+    "LaTeX",
+    "LuaLaTeX",
+    "日本語組版",
+    "チュートリアル",
+    "olcli"
+   ],
+   "related": [],
+   "abstract": "Overleaf MCP を使い、Claude Code から Overleaf の原稿を作成・編集・コンパイルする方法を解説した、初心者向けのチュートリアルです(日本語、全23ページ)。ターミナルを使ったことがない読者を想定し、実際に入力するコマンドと依頼文を手順ごとに示します。\n本編(overleaf-mcp-tutorial.pdf)の主な内容:\nClaude Code のインストールと、Overleaf MCP の登録、ログイン、接続確認\nLuaLaTeX による日本語文書の新規作成(数式、表、図、参考文献)と完成例\n手元の原稿を Overleaf に載せる方法と、既存の原稿を直す方法\nOverleaf の Git 連携との使い分けと、組み合わせて使う手順\n困ったときの対処、コマンド早見表、LaTeX の基本の書き方\n別冊「olcli チュートリアル」(olcli-tutorial.pdf、全15ページ)の主な内容:\nolcli のインストールとログイン、Overleaf MCP や Git 連携との使い分け\n手元での文書の作成と修正、Overleaf との同期\n同期の順番を誤って原稿を失うのを防ぐ手順\n共同編集、コメント、変更提案、変更箇所に印を付けた PDF の作成\nolcli は個人が開発しているツールで、Overleaf の公式製品ではありません。別冊は olcli 1.4.0 に基づき、主な操作を Linux 上で確かめました。ブラウザーを開いてログインする操作は、実際には確かめていません。\n内容は2027年1月1日時点の公式ドキュメントに基づきます。Overleaf MCP と Git 連携の主な操作は Linux 上で確かめました。macOS と Windows での操作と、Git のトークンを画面に入力して保存する操作は、実際には確かめていません。",
+   "category_label": "プログラミング入門・開発ツール・教材環境"
+  },
   {
    "id": 25775661,
    "concept_id": "25775660",
