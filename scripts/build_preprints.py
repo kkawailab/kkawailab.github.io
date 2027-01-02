@@ -25,6 +25,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "_data" / "zenodo_publications.json"
 
+RECENT_COUNT = 10  # works.html の「最近の更新」に載せる件数
+
 TYPE_LABELS = {
     "technicalnote": "テクニカルノート",
     "workingpaper": "ワーキングペーパー",
@@ -93,7 +95,7 @@ def breakdown(works):
     return "、".join(f"{type_label(t)} {n} 件" for t, n in types.most_common())
 
 
-def item_html(w):
+def item_html(w, abstract=True):
     meta = [f'<time datetime="{e(w["date"])}">{e(w["date"])}</time>', f'doi:{e(w["doi"])}']
     if w["versions"] > 1:
         meta.append(f'第 {w["versions"]} 版（初版 {e(w["first_date"])}）')
@@ -103,7 +105,7 @@ def item_html(w):
         f'rel="noopener noreferrer">{e(w["title"])}</a><span class="badge">{e(type_label(w["type"]))}</span></div>',
         f'  <p class="pub-meta">{"<span>・</span>".join(meta)}</p>',
     ]
-    if w["abstract"]:
+    if abstract and w["abstract"]:
         paras = "".join(f"<p>{e(p)}</p>" for p in w["abstract"].split("\n"))
         lines.append(f'  <details class="pub-abstract"><summary>概要</summary>{paras}</details>')
     lines.append("</li>")
@@ -139,7 +141,20 @@ def list_html(groups, works, today):
 def summary_html(groups, works, today):
     return "\n".join([
         f'<p class="muted">全 {len(works)} 件（{today} 現在）。種別の内訳: {breakdown(works)}。</p>',
+        "",
+        '<div class="category">',
+        "  <h3>最近の更新</h3>",
+        '  <p class="muted">新しく公開した資料と改訂した資料を、日付の新しい順に表示しています。</p>',
+        '  <ul class="item-list">',
+        "\n".join(item_html(w, abstract=False) for w in works[:RECENT_COUNT]),
+        "  </ul>",
+        "</div>",
+        "",
+        '<div class="category">',
+        "  <h3>分類別の件数</h3>",
         topic_list(groups, "/preprints.html"),
+        "</div>",
+        "",
         '<div class="actions">',
         f'  <a class="btn btn-primary" href="/preprints.html">一覧を見る（{len(works)} 件）</a>',
         "</div>",
