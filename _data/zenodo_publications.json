@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-01",
- "count": 220,
+ "generated": "2027-01-03",
+ "count": 221,
  "author": {
   "name": "河合 勝彦",
   "name_en": "Katsuhiko Kawai",
@@ -75,6 +75,35 @@
   }
  ],
  "works": [
+  {
+   "id": 25883629,
+   "concept_id": "25883628",
+   "category": "llm-api",
+   "title": "TinyASRで作る音声認識アプリ:はじめてのオンデバイス音声認識チュートリアル",
+   "type": "technicalnote",
+   "date": "2027-01-02",
+   "first_date": "2027-01-02",
+   "versions": 1,
+   "doi": "10.5281/zenodo.25883629",
+   "doi_url": "https://doi.org/10.5281/zenodo.25883629",
+   "concept_doi": "10.5281/zenodo.25883628",
+   "url": "https://zenodo.org/records/25883629",
+   "license": "cc-by-4.0",
+   "keywords": [
+    "音声認識",
+    "オンデバイス",
+    "チュートリアル",
+    "TinyASR",
+    "automatic speech recognition",
+    "on-device"
+   ],
+   "related": [
+    "https://github.com/dkaraush/tinyasr",
+    "https://huggingface.co/TelegramMessenger/TinyASR"
+   ],
+   "abstract": "音声認識ライブラリTinyASRを使い、日本語の音声をパソコンの中だけで文字にする小さなアプリを作る、初心者向けのチュートリアルです。録音済みの音声を文字にするアプリと、マイクに話した言葉をその場で文字にするアプリの2つを作ります。認識のために音声を外部に送ることはありません。\nTinyASRの特徴と開発元、Hugging Faceからのモデルの入手方法、アプリの使い方とプログラムの解説、容量と速度、困ったときの対処を説明しています。動作はDebian 13(arm64)で確認しました。\n収録ファイル:\ntinyasr-tutorial.pdf:チュートリアル本文\ntinyasr-minimal-app-source.zip:アプリのソースコード(C、Python、シェルスクリプト)\nTinyASRのライブラリとモデルは含みません。付属のスクリプトが配布元から取得します。",
+   "category_label": "LLM API・モデル推論サービス"
+  },
   {
    "id": 25857205,
    "concept_id": "25857204",
